@@ -1,6 +1,6 @@
 {
   "name": "lax-parallax",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "Simple react parallax component.",
   "main": "dist/index.js",
   "license": "MIT",
@@ -8,7 +8,8 @@
   "scripts": {
     "dev": "babel src --out-dir dist --verbose --watch",
     "build": "babel src --out-dir dist --verbose",
-    "buildold": "webpack"
+    "buildold": "webpack",
+    "prepare":"babel src --out-dir dist"
   },
   "dependencies": {
     "generate-unique-id": "^2.0.5"

@@ -67,7 +67,7 @@ export const Lax = ({
 		useState(opacityDeadzone);
 
 	const reset = () => {
-		setFromTop(0);
+		setFromTop(false);
 
 		setTransitionPoint(0);
 
@@ -195,7 +195,7 @@ export const Lax = ({
 	const scrollHandler = useCallback(
 		(event) => {
 			// console.log("scrollHandler");
-			if (!fromTop) {
+			if (fromTop === false) {
 				return;
 			}
 
@@ -299,7 +299,7 @@ export const Lax = ({
 		removeEventListener("scroll", scrollHandler);
 		// removeEventListener("resize", handleResize);
 
-		if (fromTop != 0) {
+		if (fromTop !== false) {
 			// console.log("fromTop changed");
 			scrollHandler();
 
